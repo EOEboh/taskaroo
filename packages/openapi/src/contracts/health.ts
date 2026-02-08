@@ -1,7 +1,10 @@
 import { initContract } from "@ts-rest/core";
 import { z } from "zod";
-import { ZHealthResponse } from "@boilerplate/zod";
 import { getSecurityMetadata } from "@/utils.js";
+
+export const ZHealthResponse = z.object({
+  status: z.string(),
+});
 
 const c = initContract();
 

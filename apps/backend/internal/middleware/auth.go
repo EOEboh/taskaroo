@@ -5,11 +5,11 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/EOEboh/taskaroo/internal/errs"
+	"github.com/EOEboh/taskaroo/internal/server"
 	"github.com/clerk/clerk-sdk-go/v2"
 	clerkhttp "github.com/clerk/clerk-sdk-go/v2/http"
 	"github.com/labstack/echo/v4"
-	"github.com/sriniously/go-boilerplate/internal/errs"
-	"github.com/sriniously/go-boilerplate/internal/server"
 )
 
 type AuthMiddleware struct {

@@ -1,9 +1,9 @@
 package service
 
 import (
-	"github.com/sriniously/go-boilerplate/internal/lib/job"
-	"github.com/sriniously/go-boilerplate/internal/repository"
-	"github.com/sriniously/go-boilerplate/internal/server"
+	"github.com/EOEboh/taskaroo/internal/lib/job"
+	"github.com/EOEboh/taskaroo/internal/repository"
+	"github.com/EOEboh/taskaroo/internal/server"
 )
 
 type Services struct {

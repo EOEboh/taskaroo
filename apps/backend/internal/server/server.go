@@ -7,13 +7,13 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/EOEboh/taskaroo/internal/config"
+	"github.com/EOEboh/taskaroo/internal/database"
+	"github.com/EOEboh/taskaroo/internal/lib/job"
+	loggerPkg "github.com/EOEboh/taskaroo/internal/logger"
 	"github.com/newrelic/go-agent/v3/integrations/nrredis-v9"
 	"github.com/redis/go-redis/v9"
 	"github.com/rs/zerolog"
-	"github.com/sriniously/go-boilerplate/internal/config"
-	"github.com/sriniously/go-boilerplate/internal/database"
-	"github.com/sriniously/go-boilerplate/internal/lib/job"
-	loggerPkg "github.com/sriniously/go-boilerplate/internal/logger"
 )
 
 type Server struct {

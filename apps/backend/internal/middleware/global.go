@@ -3,13 +3,13 @@ package middleware
 import (
 	"net/http"
 
+	"github.com/EOEboh/taskaroo/internal/errs"
+	"github.com/EOEboh/taskaroo/internal/server"
+	"github.com/EOEboh/taskaroo/internal/sqlerr"
 	"github.com/labstack/echo/v4"
 	"github.com/labstack/echo/v4/middleware"
 	"github.com/pkg/errors"
 	"github.com/rs/zerolog"
-	"github.com/sriniously/go-boilerplate/internal/errs"
-	"github.com/sriniously/go-boilerplate/internal/server"
-	"github.com/sriniously/go-boilerplate/internal/sqlerr"
 )
 
 type GlobalMiddlewares struct {

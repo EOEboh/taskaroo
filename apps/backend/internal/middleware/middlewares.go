@@ -1,8 +1,8 @@
 package middleware
 
 import (
+	"github.com/EOEboh/taskaroo/internal/server"
 	"github.com/newrelic/go-agent/v3/newrelic"
-	"github.com/sriniously/go-boilerplate/internal/server"
 )
 
 type Middlewares struct {
